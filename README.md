@@ -6,7 +6,7 @@ I work on personal robotics projects to improve and expand my technical skills, 
 I also am a member of OSU Buckeye Space Launch Initiative (BSLI), where I work on the avionics hardware team.
 
 I've got one main personal project I am working on right now, which is the Teleoperated_Torso.
-With BSLI I am currently Using Altium to help create the PCB design for our Radio Antenna Tracking System.
+With BSLI I am currently using Altium to help create the PCB design for our Radio Antenna Tracking System.
 
 I have skills in CAD, Electronics, and Coding.
 I want to go into the aerospace industry.
